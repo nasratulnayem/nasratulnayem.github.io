@@ -51,11 +51,3 @@
     display: table;
   }
 }
-
-/* Respect reduced motion preferences on element */
-@media (prefers-reduced-motion: reduce) {
-  .element-anim {
-    animation: none !important;
-    transition: none !important;
-  }
-}
