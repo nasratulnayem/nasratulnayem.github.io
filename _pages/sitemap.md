@@ -19,3 +19,5 @@ sitemap: false
   <li><a href="{{ base_path }}/portfolio/">Portfolio</a></li>
   <li><a href="{{ base_path }}/contact/">Contact</a></li>
 </ul>
+
+<!-- Reference note for sitemap and options behavior -->
