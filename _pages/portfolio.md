@@ -69,3 +69,5 @@ author_profile: false
   </div>
 </section>
 
+
+<!-- Reference note for portfolio and options behavior -->
