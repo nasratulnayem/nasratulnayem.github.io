@@ -243,9 +243,3 @@
     }
   }
 }
-
-/* Smooth opacity transition for archive state changes */
-.archive-fade {
-  transition: opacity 160ms ease-in-out;
-  will-change: opacity;
-}
