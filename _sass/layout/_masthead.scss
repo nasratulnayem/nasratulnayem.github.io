@@ -79,3 +79,9 @@
   border-bottom: 2px solid var(--global-text-color);
   /* No need to repeat pointer-events and cursor here */
 }
+
+/* Smooth opacity transition for masthead state changes */
+.masthead-fade {
+  transition: opacity 160ms ease-in-out;
+  will-change: opacity;
+}
