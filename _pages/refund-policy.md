@@ -40,3 +40,5 @@ description: "Refund policy for plugins sold by Nasratul Nayem through Freemius.
     <p class="bento-card__desc">When a refund is approved, the associated license and future download/update access will end. Timing for the returned payment is determined by the payment method and Freemius processing.</p>
   </article>
 </div>
+
+<!-- Reference note for refund-policy and options behavior -->
