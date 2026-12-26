@@ -166,3 +166,5 @@ author_profile: false
     </div>
   </div>
 </section>
+
+<!-- Reference note for services and options behavior -->
